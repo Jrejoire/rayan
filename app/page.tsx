@@ -162,45 +162,23 @@ export default function Home() {
 
       {/* SPONSORS */}
       <section className="bg-white border-b border-gray-200">
-        <div className="container mx-auto px-6 md:px-12 py-12">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10 items-stretch">
-            {[
-              { name: "Demonchy", subtitle: "Sponsor" },
-              { name: "GRS", subtitle: "Sponsor", logoSrc: "/logo/GRS%20logo.png" },
-            ].map((sponsor) => (
-              <div
-                key={sponsor.name}
-                className="rounded-sm border border-gray-200 bg-white shadow-sm"
-              >
-                <div className="p-8 flex items-center gap-6">
-                  {sponsor.logoSrc ? (
-                    <div className="h-16 w-16 rounded-full border border-gray-200 bg-white flex items-center justify-center overflow-hidden">
-                      <Image
-                        src={sponsor.logoSrc}
-                        alt={`${sponsor.name} logo`}
-                        width={64}
-                        height={64}
-                        className="h-12 w-12 object-contain"
-                      />
-                    </div>
-                  ) : (
-                    <div className="h-16 w-16 rounded-full border border-gray-200 bg-gray-50 flex items-center justify-center">
-                      <span className="font-sans font-black text-gray-400 text-lg">
-                        {sponsor.name.slice(0, 1)}
-                      </span>
-                    </div>
-                  )}
-                  <div className="flex flex-col">
-                    <div className="font-sans font-semibold uppercase tracking-widest text-gray-900">
-                      {sponsor.name}
-                    </div>
-                    <div className="mt-1 text-sm text-gray-500">
-                      {sponsor.subtitle}
-                    </div>
-                  </div>
-                </div>
-              </div>
-            ))}
+        <div className="container mx-auto px-6 md:px-12 py-8">
+          <div className="flex flex-wrap items-center justify-center gap-10 md:gap-16">
+            <Image
+              src="/logo/demonchy.svg"
+              alt="Demonchy"
+              width={260}
+              height={70}
+              unoptimized
+              className="h-10 md:h-12 w-auto opacity-80"
+            />
+            <Image
+              src="/logo/GRS%20logo.png"
+              alt="GRS"
+              width={220}
+              height={80}
+              className="h-10 md:h-12 w-auto object-contain opacity-80"
+            />
           </div>
         </div>
       </section>
